@@ -1,25 +1,25 @@
 class Chit < Formula
   desc "Plain text in, beautiful receipts out: the chit command, for ESC/POS thermal receipt printers"
   homepage "https://chit-maker.github.io/chit/"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/chit-maker/chit/releases/download/v0.5.0/chit-aarch64-apple-darwin.tar.xz"
-      sha256 "ca1ebde9bd223da5b525d26e56e1c52f0f16e648f5ad213c1b63747d385a96ac"
+      url "https://github.com/chit-maker/chit/releases/download/v0.6.0/chit-aarch64-apple-darwin.tar.xz"
+      sha256 "f047fb607cb7f2dfc7d3e6cde1b9eb2f6fc0832884e70da011245621784c54a7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/chit-maker/chit/releases/download/v0.5.0/chit-x86_64-apple-darwin.tar.xz"
-      sha256 "72645240285f7be87e2c0e3f32f17c8cf3dcde3587bdb82149c13e52f8f98742"
+      url "https://github.com/chit-maker/chit/releases/download/v0.6.0/chit-x86_64-apple-darwin.tar.xz"
+      sha256 "e91aafd32a433d7719e813954a9ff8c86ab211e9c6f2da4528bae821b118747c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/chit-maker/chit/releases/download/v0.5.0/chit-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "d49b0e67be33b8e357184c7af75c9f74ca25967e9f31070d99716dcc7a42bc04"
+      url "https://github.com/chit-maker/chit/releases/download/v0.6.0/chit-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "26f7d8603087d2c06b5d210d9c43efceecfc2626bcf46a0b2a8f96720e400fc9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/chit-maker/chit/releases/download/v0.5.0/chit-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "223c35b899a295f9a6cbfb36281a5aadb1b711f07336feca60e7c4c1725c69a3"
+      url "https://github.com/chit-maker/chit/releases/download/v0.6.0/chit-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "36d5ab3ba209eb25172c9508bb7c94ff83543a37147d5ea0c431aaeec687cac1"
     end
   end
   license "MIT"
